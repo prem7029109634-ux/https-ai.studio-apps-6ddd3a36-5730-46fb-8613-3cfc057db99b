@@ -1,0 +1,319 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Local Murshidabad grocery catalog item managed by store admins.",
+      "type": "object",
+      "properties": {
+        "nameBn": {
+          "type": "string",
+          "description": "Localized Bengali product name (1-120 chars)."
+        },
+        "categoryId": {
+          "type": "string",
+          "enum": ["fish", "meat", "vegetables", "essentials"],
+          "description": "Grocery category identifier."
+        },
+        "unitBn": {
+          "type": "string",
+          "description": "Weight or unit label in Bengali."
+        },
+        "price": {
+          "type": "integer",
+          "description": "Selling price in INR."
+        },
+        "originalPrice": {
+          "type": "integer",
+          "description": "Original MRP in INR (>= price)."
+        },
+        "descriptionBn": {
+          "type": "string",
+          "description": "Localized Bengali product description."
+        },
+        "sourceBn": {
+          "type": "string",
+          "description": "Local source/origin description in Bengali."
+        },
+        "freshnessNoteBn": {
+          "type": "string",
+          "description": "Freshness guarantee text in Bengali."
+        },
+        "badgeBn": {
+          "type": "string",
+          "description": "Optional short Bengali promotional badge."
+        },
+        "rating": {
+          "type": "number",
+          "description": "Product rating between 1.0 and 5.0."
+        },
+        "inStock": {
+          "type": "boolean",
+          "description": "Whether the product is currently available for order."
+        },
+        "popular": {
+          "type": "boolean",
+          "description": "Whether the product is featured in popular picks."
+        },
+        "todayDeal": {
+          "type": "boolean",
+          "description": "Whether the product is featured in today's deals."
+        },
+        "cutOptionsBn": {
+          "type": "array",
+          "description": "Up to 12 cutting or packing preference labels in Bengali."
+        },
+        "imageKey": {
+          "type": "string",
+          "description": "Bundled drawable catalog image key."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on writes."
+        }
+      },
+      "required": [
+        "nameBn",
+        "categoryId",
+        "unitBn",
+        "price",
+        "originalPrice",
+        "descriptionBn",
+        "sourceBn",
+        "freshnessNoteBn",
+        "rating",
+        "inStock",
+        "popular",
+        "todayDeal",
+        "cutOptionsBn",
+        "imageKey",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CartItem": {
+      "title": "CartItem",
+      "description": "Per-user shopping cart line item stored under the owner's user subtree.",
+      "type": "object",
+      "properties": {
+        "productId": {
+          "type": "string",
+          "description": "Catalog product document ID matching the cart document ID."
+        },
+        "quantity": {
+          "type": "integer",
+          "description": "Quantity selected by the customer (1-20)."
+        },
+        "selectedOptionBn": {
+          "type": "string",
+          "description": "Chosen cutting or packing option in Bengali."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on writes."
+        }
+      },
+      "required": [
+        "productId",
+        "quantity",
+        "selectedOptionBn",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer grocery order containing delivery PII restricted to owner and admin.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated customer UID."
+        },
+        "orderCodeBn": {
+          "type": "string",
+          "description": "Human-readable Bengali order code."
+        },
+        "customerNameBn": {
+          "type": "string",
+          "description": "Customer display name (PII)."
+        },
+        "customerPhone": {
+          "type": "string",
+          "description": "Customer phone number (PII)."
+        },
+        "itemsSummaryBn": {
+          "type": "string",
+          "description": "Formatted Bengali summary of ordered grocery items."
+        },
+        "itemIdsSerialized": {
+          "type": "string",
+          "description": "Compact productId:quantity pairs for reorder."
+        },
+        "totalItemCount": {
+          "type": "integer",
+          "description": "Total unit count across all items."
+        },
+        "subtotal": {
+          "type": "integer",
+          "description": "Order subtotal in INR."
+        },
+        "deliveryFee": {
+          "type": "integer",
+          "description": "Delivery fee in INR."
+        },
+        "discount": {
+          "type": "integer",
+          "description": "Coupon discount amount in INR."
+        },
+        "totalAmount": {
+          "type": "integer",
+          "description": "Grand total payable in INR."
+        },
+        "areaNameBn": {
+          "type": "string",
+          "description": "Selected Murshidabad delivery area."
+        },
+        "addressNote": {
+          "type": "string",
+          "description": "Customer delivery address note (PII)."
+        },
+        "deliverySlotBn": {
+          "type": "string",
+          "description": "Selected delivery time slot in Bengali."
+        },
+        "paymentMethodBn": {
+          "type": "string",
+          "description": "Selected payment method in Bengali."
+        },
+        "statusKey": {
+          "type": "string",
+          "enum": ["NEW", "PACKING", "DELIVERING", "COMPLETED"],
+          "description": "Machine-readable order fulfillment status."
+        },
+        "statusBn": {
+          "type": "string",
+          "description": "Localized Bengali status label."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on writes."
+        }
+      },
+      "required": [
+        "userId",
+        "orderCodeBn",
+        "customerNameBn",
+        "customerPhone",
+        "itemsSummaryBn",
+        "itemIdsSerialized",
+        "totalItemCount",
+        "subtotal",
+        "deliveryFee",
+        "discount",
+        "totalAmount",
+        "areaNameBn",
+        "addressNote",
+        "deliverySlotBn",
+        "paymentMethodBn",
+        "statusKey",
+        "statusBn",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "Localized Bengali notification scoped to an individual user.",
+      "type": "object",
+      "properties": {
+        "titleBn": {
+          "type": "string",
+          "description": "Notification title in Bengali."
+        },
+        "messageBn": {
+          "type": "string",
+          "description": "Notification body message in Bengali."
+        },
+        "type": {
+          "type": "string",
+          "enum": ["OFFER", "ORDER", "FRESH"],
+          "description": "Notification category."
+        },
+        "read": {
+          "type": "boolean",
+          "description": "Whether the notification has been read."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp set via FieldValue.serverTimestamp() on writes."
+        }
+      },
+      "required": [
+        "titleBn",
+        "messageBn",
+        "type",
+        "read",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Read-only server-managed marker granting admin access to a UID.",
+      "type": "object",
+      "properties": {
+        "active": {
+          "type": "boolean",
+          "description": "Whether admin privileges are active."
+        }
+      },
+      "required": ["active"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Grocery catalog items readable by signed-in users and writable by admins."
+    },
+    "/users/{userId}/cart/{productId}": {
+      "schema": { "$ref": "#/entities/CartItem" },
+      "description": "User-isolated shopping cart items."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer grocery orders with owner-or-admin access controls."
+    },
+    "/users/{userId}/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "User-isolated Bengali order and market notifications."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Console-managed admin role membership markers."
+    }
+  }
+}

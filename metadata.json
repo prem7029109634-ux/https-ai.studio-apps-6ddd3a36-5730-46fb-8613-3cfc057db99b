@@ -1,0 +1,6 @@
+{
+  "name": "মুর্শিদাবাদ বাজার",
+  "description": "মুর্শিদাবাদের তাজা মাছ, মাংস, টাটকা শাকসবজি ও নিত্যপ্রয়োজনীয় পণ্যের সম্পূর্ণ বাংলা গ্রোসারি শপিং অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

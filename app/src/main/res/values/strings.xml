@@ -1,0 +1,153 @@
+<resources>
+    <string name="app_name">মুর্শিদাবাদ বাজার</string>
+    <string name="brand_tagline">তাজা ও খাঁটি স্থানীয় বাজার</string>
+    <string name="delivery_to_label">ডেলিভারি ঠিকানা</string>
+    <string name="select_location_title">আপনার এলাকা নির্বাচন করুন</string>
+    <string name="select_location_subtitle">মুর্শিদাবাদের নির্বাচিত এলাকায় ৩০ মিনিটে দ্রুত ডেলিভারি</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">হোম</string>
+    <string name="nav_categories">পণ্য</string>
+    <string name="nav_cart">কার্ট</string>
+    <string name="nav_notifications">বিজ্ঞপ্তি</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">মাছ, মাংস, সবজি বা চাল খুঁজুন…</string>
+    <string name="search_clear">অনুসন্ধান মুছুন</string>
+    <string name="no_results_title">কোনো পণ্য পাওয়া যায়নি</string>
+    <string name="no_results_subtitle">অন্য কোনো নাম লিখে খুঁজুন অথবা অন্য বিভাগ বেছে নিন।</string>
+
+    <!-- Home -->
+    <string name="hero_badge">সকাল ৬টার তাজা বাজার</string>
+    <string name="hero_title">মুর্শিদাবাদের সেরা তাজা বাজার এখন আপনার হাতে</string>
+    <string name="hero_subtitle">তাজা মাছ, মাংস, খেতের সবজি ও নিত্যপ্রয়োজনীয় পণ্য দ্রুত ডেলিভারি</string>
+    <string name="hero_cta">বাজার শুরু করুন</string>
+    <string name="section_categories">বাজারের বিভাগসমূহ</string>
+    <string name="section_deals">আজকের সেরা ছাড়</string>
+    <string name="section_popular">জনপ্রিয় স্থানীয় পণ্য</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="trust_freshness">১০০% তাজা ও যাচাইকৃত</string>
+    <string name="trust_delivery">৩০ মিনিটে ডেলিভারি</string>
+    <string name="trust_local">স্থানীয় চাষী ও জেলেদের পণ্য</string>
+
+    <!-- Categories -->
+    <string name="cat_all">সব পণ্য</string>
+    <string name="cat_fish">তাজা মাছ</string>
+    <string name="cat_meat">তাজা মাংস</string>
+    <string name="cat_vegetables">টাটকা শাকসবজি</string>
+    <string name="cat_essentials">নিত্যপ্রয়োজনীয়</string>
+
+    <!-- Product actions -->
+    <string name="add_to_cart">যোগ করুন</string>
+    <string name="add_to_cart_full">কার্টে যোগ করুন</string>
+    <string name="decrease_qty">পরিমাণ কমান</string>
+    <string name="increase_qty">পরিমাণ বাড়ান</string>
+    <string name="remove_item">আইটেম মুছুন</string>
+    <string name="product_source_label">উৎস</string>
+    <string name="product_freshness_label">সতেজতার নিশ্চয়তা</string>
+    <string name="product_cut_option">কাটিং ও প্যাকিং পছন্দ</string>
+    <string name="product_description_label">পণ্যের বিবরণ</string>
+
+    <!-- Cart & Checkout -->
+    <string name="cart_title">আপনার বাজারের কার্ট</string>
+    <string name="cart_empty_title">আপনার কার্ট এখনো খালি</string>
+    <string name="cart_empty_subtitle">তাজা মাছ, মাংস, শাকসবজি ও নিত্যপ্রয়োজনীয় পণ্য কার্টে যোগ করে অর্ডার করুন।</string>
+    <string name="browse_products">বাজারে যান</string>
+    <string name="delivery_slot_title">ডেলিভারির সময় বেছে নিন</string>
+    <string name="coupon_title">ছাড়ের কুপন প্রয়োগ করুন</string>
+    <string name="coupon_placeholder">কুপন কোড লিখুন</string>
+    <string name="coupon_apply">প্রয়োগ</string>
+    <string name="coupon_remove">সরান</string>
+    <string name="payment_method_title">পেমেন্টের মাধ্যম</string>
+    <string name="bill_summary_title">বিলের বিবরণ</string>
+    <string name="bill_subtotal">মোট বাজার মূল্য</string>
+    <string name="bill_delivery">ডেলিভারি চার্জ</string>
+    <string name="bill_free">ফ্রি</string>
+    <string name="bill_discount">কুপন ছাড়</string>
+    <string name="bill_total">সর্বমোট প্রদেয়</string>
+    <string name="place_order">অর্ডার নিশ্চিত করুন</string>
+    <string name="address_note_label">বাসা / রাস্তার ঠিকানা ও মোবাইল নম্বর</string>
+    <string name="address_note_placeholder">যেমন: স্কোয়ার ফিল্ড রোড, বহরমপুর • ৯৮xxxxxxx০</string>
+    <string name="order_success_title">আপনার অর্ডার সফল হয়েছে!</string>
+    <string name="order_success_subtitle">মুর্শিদাবাদ বাজার থেকে আপনার অর্ডারটি গ্রহণ করা হয়েছে। খুব শীঘ্রই তাজা পণ্য পৌঁছে দেওয়া হবে।</string>
+    <string name="order_success_ok">অর্ডার দেখুন</string>
+    <string name="order_continue_shopping">আরও বাজার করুন</string>
+
+    <!-- Notifications & Orders -->
+    <string name="tab_notifications">বিজ্ঞপ্তি</string>
+    <string name="tab_orders">আমার অর্ডার</string>
+    <string name="mark_all_read">সব পঠিত করুন</string>
+    <string name="notifications_empty_title">কোনো নতুন বিজ্ঞপ্তি নেই</string>
+    <string name="notifications_empty_subtitle">নতুন তাজা পণ্যের আগমন ও অর্ডারের আপডেট এখানে দেখা যাবে।</string>
+    <string name="orders_empty_title">কোনো পূর্ববর্তী অর্ডার নেই</string>
+    <string name="orders_empty_subtitle">আপনার প্রথম অর্ডারটি সম্পন্ন করলে এখানে বিস্তারিত দেখা যাবে।</string>
+    <string name="reorder">আবার অর্ডার করুন</string>
+    <string name="enable_push_title">তাৎক্ষণিক অর্ডার বিজ্ঞপ্তি চালু করুন</string>
+    <string name="enable_push_subtitle">মাছ-মাংসের নতুন স্টক ও ডেলিভারি আপডেট সরাসরি ফোনে পান।</string>
+    <string name="enable_push_button">চালু করুন</string>
+    <string name="notification_channel_name">অর্ডার ও বাজার বিজ্ঞপ্তি</string>
+    <string name="notification_channel_desc">মুর্শিদাবাদ বাজারের অর্ডার নিশ্চিতকরণ, ডেলিভারি ও তাজা পণ্যের অফার</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_close">বন্ধ করুন</string>
+    <string name="cd_notifications">বিজ্ঞপ্তি খুলুন</string>
+    <string name="cd_hero_image">মুর্শিদাবাদ বাজারের তাজা মাছ, সবজি ও মসলা</string>
+    <string name="cd_location_pin">ডেলিভারি এলাকা</string>
+    <string name="cd_clear_cart">কার্ট খালি করুন</string>
+    <string name="cd_delete_notification">বিজ্ঞপ্তি মুছুন</string>
+
+    <!-- Admin Panel -->
+    <string name="nav_admin">অ্যাডমিন</string>
+    <string name="admin_title">অ্যাডমিন প্যানেল</string>
+    <string name="admin_subtitle">পণ্য, স্টক ও অর্ডার পরিচালনা করুন</string>
+    <string name="admin_tab_overview">সারসংক্ষেপ</string>
+    <string name="admin_tab_products">পণ্য</string>
+    <string name="admin_tab_orders">অর্ডার</string>
+    <string name="admin_metric_sales">মোট বিক্রি</string>
+    <string name="admin_metric_orders">মোট অর্ডার</string>
+    <string name="admin_add_product_fab">নতুন পণ্য</string>
+    <string name="admin_add_product_title">নতুন পণ্য যোগ করুন</string>
+    <string name="admin_edit_product_title">পণ্য সম্পাদনা করুন</string>
+    <string name="admin_field_name">পণ্যের নাম (বাংলায়)</string>
+    <string name="admin_field_category">বিভাগ নির্বাচন করুন</string>
+    <string name="admin_field_unit">ওজন / পরিমাণ</string>
+    <string name="admin_field_price">বিক্রয় মূল্য (₹)</string>
+    <string name="admin_field_discount">ছাড় (%)</string>
+    <string name="admin_field_image">পণ্যের ছবি নির্বাচন করুন</string>
+    <string name="admin_field_source">উৎসের তথ্য</string>
+    <string name="admin_field_description">পণ্যের বিবরণ</string>
+    <string name="stock_in">স্টকে আছে</string>
+    <string name="stock_out">স্টক শেষ</string>
+    <string name="customer_name_label">গ্রাহকের নাম</string>
+    <string name="customer_name_placeholder">যেমন: অনির্বাণ রায়</string>
+    <string name="customer_phone_label">মোবাইল নম্বর</string>
+    <string name="customer_phone_placeholder">যেমন: ৯৮৩০০১২৩৪৫</string>
+
+    <!-- Admin PIN Lock -->
+    <string name="admin_pin_title">অ্যাডমিন প্যানেল সুরক্ষিত</string>
+    <string name="admin_pin_subtitle">প্রবেশ করতে আপনার ৪-সংখ্যার পিন কোড লিখুন</string>
+    <string name="admin_pin_default_hint">প্রথমবারের ডিফল্ট পিন: ১২৩৪</string>
+    <string name="admin_pin_error_wrong">ভুল পিন কোড! অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="admin_pin_clear">সব মুছুন</string>
+    <string name="admin_pin_backspace">একটি সংখ্যা মুছুন</string>
+    <string name="admin_lock_button">প্যানেল লক করুন</string>
+    <string name="admin_change_pin_button">পিন পরিবর্তন করুন</string>
+    <string name="admin_change_pin_title">অ্যাডমিন পিন পরিবর্তন</string>
+    <string name="admin_current_pin_label">বর্তমান পিন কোড</string>
+    <string name="admin_new_pin_label">নতুন ৪-সংখ্যার পিন</string>
+    <string name="admin_confirm_pin_label">নতুন পিন নিশ্চিত করুন</string>
+
+    <!-- Auth & Cloud Sync -->
+    <string name="auth_welcome_title">মুর্শিদাবাদ বাজারে স্বাগতম</string>
+    <string name="auth_welcome_subtitle">তাজা মাছ, মাংস, শাকসবজি ও নিত্যপ্রয়োজনীয় পণ্য ক্লাউডে নিরাপদে সংরক্ষণ ও অর্ডার করতে সাইন ইন করুন।</string>
+    <string name="auth_google_button">Google দিয়ে সাইন ইন করুন</string>
+    <string name="auth_signing_in">সাইন ইন হচ্ছে…</string>
+    <string name="auth_privacy_note">আপনার কার্ট, অর্ডার ও বিজ্ঞপ্তি আপনার Google অ্যাকাউন্টে সুরক্ষিত থাকবে।</string>
+    <string name="auth_sign_out">সাইন আউট</string>
+    <string name="auth_sign_out_cd">অ্যাকাউন্ট থেকে সাইন আউট করুন</string>
+    <string name="auth_error_generic">সাইন ইন সম্পন্ন করা যায়নি। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="auth_error_missing_config">Google Sign-In কনফিগারেশন পাওয়া যায়নি।</string>
+    <string name="auth_error_no_activity">সাইন ইন চালু করতে অ্যাক্টিভিটি পাওয়া যায়নি।</string>
+    <string name="admin_cloud_readonly_notice">আপনার অ্যাকাউন্টটি গ্রাহক অ্যাকাউন্ট। ক্লাউডে পণ্য পরিবর্তন ও সব অর্ডার দেখতে অ্যাডমিন Google অ্যাকাউন্ট দিয়ে সাইন ইন করুন।</string>
+</resources>
